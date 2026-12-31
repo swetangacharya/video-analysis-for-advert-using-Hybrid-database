@@ -1,0 +1,7 @@
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-remote-theme
+
+title: Multimodal Video Scene Intelligence & Ad-Break Engine
+description: Automated scene segmentation, Qwen2.5-VL structured metadata extraction, SCTE-35 ad-break placement, and Neo4j + Milvus hybrid search.
+show_downloads: true
