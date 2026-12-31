@@ -14,5 +14,6 @@ Then load the results into existing Neo4j graph and vector DB.
 Do not ask the model to invent timestamps: vision models are unreliable at precise timecodes.   
 
 **Pipeline Overview**:  
+![Alt text](images/overview_chart.png)
 
 
