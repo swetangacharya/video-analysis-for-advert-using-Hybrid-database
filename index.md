@@ -16,4 +16,12 @@ Do not ask the model to invent timestamps: vision models are unreliable at preci
 **Pipeline Overview**:  
 ![Alt text](images/overview_chart.png)
 
+**Setup-Module installation**  
+install scenedetect[opencv] accelerate qwen-vl-utils[decord]
+install autoawq outlines  
+**Download Sample Video**  
+  *  Download Tears of Steel from the Blender Studio site, do not use channel data on free models due to rights issue.
+  *  cut the video accordingly so that short duration video can be used in free models to test the pipeline
+
+
 
