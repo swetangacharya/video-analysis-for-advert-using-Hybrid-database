@@ -19,9 +19,13 @@ Do not ask the model to invent timestamps: vision models are unreliable at preci
 **Setup-Module installation**  
 install scenedetect[opencv] accelerate qwen-vl-utils[decord]
 install autoawq outlines  
-**Download Sample Video**  
+**Download Sample Video,load model,split video in chunk size with threshold**  
   *  Download Tears of Steel from the Blender Studio site, do not use channel data on free models due to rights issue.
-  *  cut the video accordingly so that short duration video can be used in free models to test the pipeline
+  *  Cut the video accordingly so that short duration video can be used in free models to test the pipeline.
+  *  Define a pydantic schema for the exact format of output we need.
+  *  Load any free VLM (for ex. Qwen2.5-VL-3B-Instruct).
+  *  split video in chunk of 30sec and max 60sec of size.
+  *  Detect the scene boundary from module scenedetect. if scene is > 60sec make Synthetic=True
 
 
 
